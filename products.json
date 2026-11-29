@@ -140,6 +140,16 @@
    "image": "images/omega3.jpg",
    "id": "omega-3",
    "headline": "Omega-3 Fish Oil Capsules With No Fishy Aftertaste"
+  },
+  {
+   "enabled": true,
+   "category": "Fitness accessories",
+   "title": "PowerMax Fitness Walking Pad 3HP Motorised Treadmill, Foldable, 110 kg",
+   "headline": "Walking Pad Treadmill for Home, Foldable and Under-Sofa Storage",
+   "note": "Why I pick it: a compact motorised walking pad for home use, for the daily and post-meal walks I recommend. It has a 3 HP motor, a 1 to 6 km/h speed range, a 2-level manual incline, an LED display and a remote. The 900 x 380 mm belt supports users up to 110 kg, and it folds flat to slide under a sofa or stand upright. Built for walking and light jogging, so check the weight guidance on the Amazon page.",
+   "url": "https://link.amazon/B02WiwDvr",
+   "image": "images/walking-pad.jpg",
+   "id": "walking-pad"
   }
  ]
 }
