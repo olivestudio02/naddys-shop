@@ -341,3 +341,130 @@ MORE.append(dict(
 <ul><li>American College of Sports Medicine, Medicine and Science in Sports and Exercise, 2009: progression models in resistance training for healthy adults.</li><li>Plotkin et al., PeerJ, 2022: progressive overload with added reps versus added load.</li></ul>
 <div class="box"><b class="t">Check first if</b>you have an injury or a medical condition. Talk to your doctor or a qualified coach before changing your training.</div>
 """))
+
+
+# ---- Batch 1 (converted from long videos 10, 11, 12), 20 Dec 2026 ----
+MORE.append(dict(
+ slug="lose-12-kg-fast-without-losing-muscle", date="2026-12-20", cat="Fat loss",
+ title="How to Lose 12 kg Fast Without Losing Muscle: The 5-Gear Plan",
+ desc="A step-by-step fat loss plan with real numbers: the weekly speed limit, how many calories to eat, how to protect muscle, how to walk, and how to keep the weight off.",
+ tagline="A realistic way to lose 12 kg in 15 weeks: one speed limit, a calorie number you can calculate on your phone, and a plan to keep it off.",
+ body=vid("https://youtu.be/VO7--81LeHc") + """
+<p class="lead">Crash diets fail for one reason: they break the speed limit. You can lose fat fast, but only up to a point. Past it, you lose muscle, feel exhausted and gain the weight back. This plan works in five parts, and every number below is for an example person who weighs 80 kg. Swap in your own weight.</p>
+<h2>Step 1: know your weekly speed limit</h2>
+<p>A widely used guide is to lose up to about 1 percent of your body weight per week for a fast but sustainable pace, and about half of that for a gentler one. For 80 kg, that is 800 grams a week at the fast end and 400 grams at the slow end.</p>
+<p>At 800 grams a week, 15 weeks gives you 12 kg. That is about four months, which is quick, yet it stays inside the limit.</p>
+<p>The calorie maths is simple. One kilo of body fat holds roughly 7,700 calories. So 12 kg is about 92,000 calories. Spread across 105 days, that is a gap of roughly 880 calories a day. We will build that gap from food, lifting and walking, not from starving.</p>
+<h2>Step 2: set your food number and build plates</h2>
+<p>As a rough starting point, multiply your body weight in kilograms by 26 to estimate daily eating calories for fat loss, and by 33 to estimate what you burn. For 80 kg that is about 2,080 eaten against about 2,640 burned, a gap of around 550 calories before you even exercise. These are estimates, not lab results. Follow them for two weeks. If the scale does not move, trim 100 calories, for example half a portion of rice.</p>
+<p>Counting every bite is tiring, so use a simple building block: servings of about 50 grams. Each of these gives roughly 50 grams of the nutrient shown.</p>
+<ul>
+<li><b>50 g protein (non-vegetarian):</b> about 170 g cooked chicken, 220 g cooked fish, 8 eggs, or 2 scoops of whey protein.</li>
+<li><b>50 g protein (vegetarian):</b> about 250 g low-fat paneer, 350 g tofu, or 100 g dry soya chunks. Soya chunks also bring about 33 g of carbs, so count those. Check the packet, because paneer and tofu vary by brand.</li>
+<li><b>50 g carbs:</b> two bananas, about 170 g cooked rice, or 75 g dry oats.</li>
+</ul>
+<p>Three servings of each across the day gives around 150 g of protein and 150 g of carbs. Add some healthy fat, vegetables and a bowl of curd, and you land near 2,000 calories.</p>
+<p>A day could look like this: oats with a scoop of whey or eggs for breakfast, grilled chicken or paneer with rice and a large pile of vegetables for lunch, curd with fruit as a sweet fix, and a wrap with salad when you want something that does not feel like a diet.</p>
+<div class="box"><b class="t">What I use</b>When my protein falls short on busy days, I use a whey protein I tested. My picks are on the shop page: <a href="/shop/">my protein picks</a>.</div>
+<h2>Step 3: lift weights to protect your muscle</h2>
+<p>If you lose weight without lifting, a larger share of what you lose can be muscle. You end up smaller, not leaner, and muscle is the tissue that keeps your resting energy use higher.</p>
+<p>If you are short on time, three full-body days a week is a solid plan: a squat pattern, a push, a pull and a hinge such as a deadlift or hip thrust. Push hard on fewer exercises. With more time, four or five days works better. Try to train each muscle about twice a week.</p>
+<h2>Step 4: walk fast and add steps</h2>
+<p>Interval walking comes from research in Japan. Warm up for 5 minutes, then alternate 3 minutes of brisk walking with 3 minutes of easy walking, four times. That is about 30 minutes. Brisk means you are in a hurry, but not running. It is easier on the knees than jogging and does not usually leave you ravenous.</p>
+<p>Steps count too. At around 80 kg, 1,000 steps burns about 40 calories, so adding 6,000 steps a day burns roughly 250 extra. Short walks after meals make this easy, and they also help blood sugar. Aim for 8,000 to 10,000 steps.</p>
+<p>Put it together: about 550 from food, 100 from the extra muscle work and 250 from walking is close to the 880-calorie daily gap we needed.</p>
+<h2>Step 5: finish with a slow climb back up</h2>
+<p>This is the part most plans skip. When the 15 weeks end, do not jump back to old habits. Raise your calories by about 100 every two weeks. If you finished near 1,900, go to 2,000, then 2,100, then 2,200, and keep going until you reach your new maintenance level. That level will be lower than before, because you now weigh less.</p>
+<p>You keep the same habits: protein, lifting and walking. This is not quitting. It is how the fat stays off, and it lets you eat out with family without guilt.</p>
+<h2>Recap</h2>
+<ul>
+<li>Stay under the speed limit: up to about 1 percent of body weight per week.</li>
+<li>Eat your number and build plates with 50-gram servings.</li>
+<li>Lift, at least three days a week.</li>
+<li>Walk briskly in intervals and add steps.</li>
+<li>Climb back up slowly at the end.</li>
+</ul>
+<div class="box"><b class="t">Credit</b>The speed-limit and five-gear idea is inspired by Dr. Mike Diamonds (<a href="https://youtube.com/@doctormikediamonds" rel="noopener">his YouTube channel</a>). The examples and numbers here are my own.</div>
+<h2>Sources</h2>
+<ul><li>Rule of thumb of about 7,700 kcal per kg of body fat, widely used in nutrition guidance (an estimate, since real weight change also depends on water and metabolism).</li><li>Interval walking: Nemoto et al., Mayo Clinic Proceedings, 2007 (Japanese interval walking training).</li><li>Daily calorie estimates here are rough rules of thumb, not lab measurements.</li></ul>
+<div class="box"><b class="t">Check first if</b>you have a medical condition or take medication. Talk to your doctor before starting a calorie deficit.</div>
+"""))
+
+MORE.append(dict(
+ slug="lean-bulk-desk-job-build-muscle-without-belly-fat", date="2026-12-20", cat="Muscle",
+ title="Lean Bulk for Desk Jobs: Build Muscle Without Getting Fat",
+ desc="A practical lean bulk plan for office workers: how many extra calories, how much protein, a push-pull-legs split, sleep and steps, and how to check your progress each week.",
+ tagline="A small calorie surplus, enough protein and a weekly check: how desk workers can gain muscle without a bigger belly.",
+ body=vid("https://youtu.be/W8lU4yBMjQU") + """
+<p class="lead">Most people hear "bulking" and picture eating everything in sight. The scale goes up, but so does the waist. A lean bulk is slower on purpose. Muscle grows slowly, so you only need to supply a small surplus. Anything above that mostly turns into fat. All numbers below use an 80 kg example.</p>
+<h2>Step 1: eat a small surplus, not a flood</h2>
+<p>To estimate your maintenance calories, multiply your weight in kilograms by about 33. For 80 kg that is roughly 2,640. Add about 300 calories and you get a target near 2,950. Treat it as a starting point and adjust with the scale, as described in step 5.</p>
+<p>What does 300 calories look like? A banana, a scoop of whey and a small handful of peanuts is roughly 300. No second dinner needed. Desk workers burn less during the day, so the surplus is small, and sweet drinks or extra biscuits can use it up without adding anything useful.</p>
+<h2>Step 2: get enough protein</h2>
+<p>Protein supplies the raw material. A large meta-analysis in the British Journal of Sports Medicine (Morton and colleagues, 2018) found that benefits for muscle gain levelled off around 1.6 grams per kilogram of body weight per day for most people. Many coaches use a range of roughly 1.6 to 2 grams per kilo, depending on goals. For an 80 kg person, 1.6 g per kilo is about 130 grams.</p>
+<p>A rough guide: 50 grams of protein is about 170 g of cooked chicken, 8 eggs, or two scoops of whey. So 130 grams is roughly two and a half of those through the day. Vegetarians can use low-fat paneer, tofu, soya chunks and curd. Check the packet for the real protein number.</p>
+<p>At a desk, a simple pattern works: eggs or oats with whey for breakfast, a proper lunch with chicken or paneer, rice and plenty of vegetables, curd and fruit in the evening, and a lighter dinner with protein and vegetables. Rice and roti are fine, because carbs fuel hard training. Packing lunch helps, since canteen meals are where 300 extra calories quietly become 900.</p>
+<div class="box"><b class="t">What I use</b>For the easy protein top-up, I use a whey I tested. See it on the shop page: <a href="/shop/">my protein picks</a>.</div>
+<h2>Step 3: train with a plan and add a little each week</h2>
+<p>Food only helps if training gives your muscles a reason to grow. A push-pull-legs split is simple: push days cover chest, shoulders and triceps, pull days cover back and biceps, and leg days cover legs. A week could be push, pull, legs, a break or light cardio, then push, pull, legs again. If you want a full day off, move legs to Thursday.</p>
+<p>Two sessions per muscle per week is a strong default. Research by Schoenfeld and colleagues (2016) found that hitting a muscle twice a week produced better growth than once a week when total work was matched. A common target is about 10 to 15 hard sets per muscle per week. Pick weights where the last couple of reps are a real grind, with about two reps still in the tank.</p>
+<p>Short on time? Three full-body days work. Choose a squat, a push, a pull and a hinge, and push each properly. Whatever you do, write your numbers down and try to beat last time by one rep or a little extra weight.</p>
+<h2>Step 4: protect recovery with sleep and walking</h2>
+<p>Muscle is built after the workout, not during it. Aim for about seven hours of sleep at a fixed time. A bad night makes training worse and raises hunger the next day, which is how a small surplus becomes a large one.</p>
+<p>Keep walking as well. A desk job means long hours sitting, so aim for 8,000 to 10,000 steps, ideally in a few short walks after meals. This does not cancel muscle gain. It helps keep appetite and waist size in check. Standing up once an hour for two minutes also helps your back and your training.</p>
+<h2>Step 5: weigh yourself weekly and adjust by 100 calories</h2>
+<p>This step separates a lean bulk from a hopeful one. Weigh yourself on the same morning each week and look at the trend, not a single day. A commonly used guideline is to gain about 0.25 to 0.5 percent of body weight per week, which is 200 to 400 grams for an 80 kg person. It is a coaching rule of thumb, not a law.</p>
+<ul>
+<li>Gaining faster than that? Cut about 100 calories a day.</li>
+<li>No change for three weeks? Add about 100 calories a day.</li>
+<li>Measure your waist at the belly button once a month. If the scale and the tape are both rising fast, you are over-delivering.</li>
+</ul>
+<p>At around 300 grams a week, 12 weeks gives roughly 3 to 4 kg. Not all of it is muscle: some is water and a little is fat. That is normal and exactly why you go slowly. After the bulk, you can hold, or run a fat loss phase and see what you built.</p>
+<h2>Recap</h2>
+<ul>
+<li>Eat about 300 calories above maintenance.</li>
+<li>Get roughly 1.6 to 2 g of protein per kilo, depending on your body and goal.</li>
+<li>Train every muscle twice a week and add a little each session.</li>
+<li>Sleep seven hours and keep walking.</li>
+<li>Weigh weekly and adjust by 100 calories.</li>
+</ul>
+<h2>Sources</h2>
+<ul><li>Morton et al., British Journal of Sports Medicine, 2018: protein supplementation and resistance training gains (meta-analysis).</li><li>Schoenfeld, Ogborn and Krieger, Sports Medicine, 2016: training frequency and muscle growth.</li><li>Calorie estimates and weekly gain ranges are common coaching rules of thumb, not exact values.</li></ul>
+<div class="box"><b class="t">Check first if</b>you have a medical condition, kidney problems or take medication. Talk to your doctor before raising protein or changing your diet.</div>
+"""))
+
+MORE.append(dict(
+ slug="supplements-that-work-and-ones-to-skip", date="2026-12-20", cat="Supplements",
+ title="Supplements That Work and 5 to Skip: What the Research Says",
+ desc="Which supplements are backed by evidence (creatine, whey, vitamin D if low) and which are mostly marketing (fat burners, detox teas, BCAAs, testosterone boosters, mass gainers).",
+ tagline="Three supplements with real evidence, five that mostly waste money, and a simple three-question test for anything else.",
+ body=vid("https://youtu.be/NWaTGVFF6XM") + """
+<p class="lead">The supplement shelf is crowded and expensive. Some products have solid evidence. Many do not. Before you buy anything, ask three questions. Has it been tested in real human studies, not just described on a label? Is the effect big enough to notice? And do you already get it from food? If it fails these, it is a snack in a fancy tub. Also remember that supplements are the last 5 percent of results. Training, enough protein from food and sleep come first.</p>
+<h2>Keep 1: creatine monohydrate</h2>
+<p>Creatine is one of the most studied sports supplements. The International Society of Sports Nutrition position stand (Kreider and colleagues, 2017) supports it for strength and lean mass gains. The common dose is 3 to 5 grams a day, taken at any time but every day. A loading phase is not required.</p>
+<p>Plain monohydrate is enough. More expensive versions have not beaten it. Expect a small rise on the scale from water stored inside muscle, and a bit more strength over several weeks. People with kidney problems should speak to a doctor first. For a full guide, read <a href="/articles/creatine-monohydrate-guide/">creatine monohydrate: what it does and how to take it</a>.</p>
+<h2>Keep 2: whey protein, if your meals fall short</h2>
+<p>Whey is simply food in a convenient form. If your meals already give you enough protein, you do not need it. If you fall short, especially on busy office days, a scoop closes the gap cheaply. Pick a brand that shares lab results for what is inside the tub. A simple test: track your protein for three days. If you are short, add one scoop. If not, save the money. More detail is in <a href="/articles/how-to-choose-a-whey-protein/">how to choose a whey protein</a>.</p>
+<div class="box"><b class="t">What I use</b>I list the whey and creatine I trust, with a short note on why, on the shop page: <a href="/shop/">see my supplement picks</a>.</div>
+<h2>Keep 3: vitamin D, but only if you are low</h2>
+<p>Many Indian studies report low vitamin D in a large share of people, especially indoor office workers (Aparna and colleagues, 2018, Journal of Family Medicine and Primary Care). There is an honest caveat, though. A 2026 review in Cureus (Kumar and colleagues) argues that global cut-offs may make the problem look larger in India than it is, and suggests testing people at risk rather than supplementing everyone.</p>
+<p>So do not guess, and do not take high doses on your own. If a blood test shows you are low, follow the dose your doctor gives you. If you are not low, extra vitamin D will not make you stronger. The right supplement is the one your body is actually missing.</p>
+<h2>Skip 1 and 2: fat burners and detox teas</h2>
+<p>Most fat burners are caffeine plus plant extracts. A review of 54 randomised trials of herbal weight loss products (Maunder and colleagues, 2020) found no clinically meaningful weight loss from them. Detox teas mostly make you lose water and visit the toilet more. A review of detox diets (Klein and Kiat, 2015) found no good evidence that they remove toxins or support lasting weight loss. Your liver and kidneys already do that job.</p>
+<p>What works for fat loss is a modest calorie gap and daily walking. If you want caffeine, a normal tea or coffee gives you the same thing for far less money.</p>
+<h2>Skip 3: BCAAs</h2>
+<p>Branched-chain amino acids are three of the amino acids already in your protein. A review by Wolfe (2017) concluded that BCAAs alone cannot build muscle the way a full protein source does. If you eat enough protein, they add very little, so you are paying extra for a small slice of what is already on your plate.</p>
+<h2>Skip 4: testosterone boosters</h2>
+<p>Researchers reviewed 50 popular testosterone booster products (Clemesha and colleagues, 2020, World Journal of Men's Health). About 90 percent claimed to boost testosterone, but fewer than a quarter had any published data to support the claim. Sleep, strength training and not crash dieting will do far more for you.</p>
+<h2>Skip 5: mass gainers</h2>
+<p>Most of a mass gainer tub is fast carbohydrate such as maltodextrin, with some protein. A glass of milk, a banana and a couple of spoons of peanut butter does a similar job at a lower price. If you are building muscle, our guide to a <a href="/articles/lean-bulk-desk-job-build-muscle-without-belly-fat/">lean bulk for desk jobs</a> shows how to do it with normal food.</p>
+<h2>Recap</h2>
+<ul>
+<li><b>Keep:</b> creatine, whey if your protein is short, and vitamin D only if a test says you are low.</li>
+<li><b>Skip:</b> fat burners, detox teas, BCAAs, testosterone boosters and mass gainers.</li>
+<li>This week, write down what you spend on supplements each month and cross out anything on the skip list.</li>
+</ul>
+<h2>Sources</h2>
+<ul><li>Kreider et al., Journal of the International Society of Sports Nutrition, 2017: creatine position stand.</li><li>Aparna et al., Journal of Family Medicine and Primary Care, 2018: vitamin D deficiency in India.</li><li>Kumar et al., Cureus, 2026: vitamin D deficiency in India and global cut-offs.</li><li>Maunder et al., Diabetes, Obesity and Metabolism, 2020: herbal medicines for weight loss (54 trials).</li><li>Klein and Kiat, Journal of Human Nutrition and Dietetics, 2015: detox diets.</li><li>Wolfe, Journal of the International Society of Sports Nutrition, 2017: BCAAs and muscle protein synthesis.</li><li>Clemesha et al., World Journal of Men's Health, 2020: testosterone-boosting supplements.</li></ul>
+<div class="box"><b class="t">Check first if</b>you have a medical condition, are pregnant or take medication. Talk to your doctor before starting any supplement.</div>
+"""))

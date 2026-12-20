@@ -137,7 +137,7 @@ def jsq(s):
 ARTICLES = []
 
 COVPOS={"how-to-choose-a-whey-protein":"50% 8%"}
-COVERS={"creatine-monohydrate-guide":"/images/topics/creatine-cover.jpg","progressive-overload-no-results-gym":"/images/topics/overload-cover.jpg","magnesium-for-sleep-and-recovery":"/images/topics/magnesium-sleep.jpg","how-to-choose-a-whey-protein":"/images/brand/naddy-kitchen.jpg","fasted-morning-walk-fat-loss":"/images/topics/fasted-walk.jpg","visceral-fat-belly-fat-explained":"/images/topics/visceral-fat.jpg","eat-in-the-right-order-blood-sugar":"/images/topics/food-order.jpg","why-fat-loss-stopped-plateau":"/images/topics/plateau.jpg","5-habits-stay-lean-full-time-job":"/images/topics/habits.jpg","4-things-wrecking-sleep-and-fat-loss":"/images/topics/sleep.jpg","cardio-or-weights-for-fat-loss":"/images/topics/cardio-weights.jpg","festive-season-without-gaining-fat":"/images/topics/festive.jpg","intermittent-fasting-does-it-work":"/images/topics/fasting.jpg"}
+COVERS={"creatine-monohydrate-guide":"/images/topics/creatine-cover.jpg","progressive-overload-no-results-gym":"/images/topics/overload-cover.jpg","magnesium-for-sleep-and-recovery":"/images/topics/magnesium-sleep.jpg","how-to-choose-a-whey-protein":"/images/brand/naddy-kitchen.jpg","fasted-morning-walk-fat-loss":"/images/topics/fasted-walk.jpg","visceral-fat-belly-fat-explained":"/images/topics/visceral-fat.jpg","eat-in-the-right-order-blood-sugar":"/images/topics/food-order.jpg","why-fat-loss-stopped-plateau":"/images/topics/plateau.jpg","5-habits-stay-lean-full-time-job":"/images/topics/habits.jpg","4-things-wrecking-sleep-and-fat-loss":"/images/topics/sleep.jpg","cardio-or-weights-for-fat-loss":"/images/topics/cardio-weights.jpg","festive-season-without-gaining-fat":"/images/topics/festive.jpg","intermittent-fasting-does-it-work":"/images/topics/fasting.jpg","lose-12-kg-fast-without-losing-muscle":"/images/topics/lose-12-kg-fast-without-losing-muscle-cover.jpg","lean-bulk-desk-job-build-muscle-without-belly-fat":"/images/topics/lean-bulk-desk-job-build-muscle-without-belly-fat-cover.jpg","supplements-that-work-and-ones-to-skip":"/images/topics/supplements-that-work-and-ones-to-skip-cover.jpg"}
 CATS={}
 def pagehead(eyebrow, title, lead="", meta=""):
     return f'<div class="pagehead"><div class="bi"><p class="eyebrow">{eyebrow}</p><h1>{html.escape(title)}</h1>' + (f'<p class="lead">{lead}</p>' if lead else "") + (f'<p class="meta">{meta}</p>' if meta else "") + '</div></div>'
@@ -250,6 +250,7 @@ article("how-to-choose-a-whey-protein",
 
 from articles_data import MORE
 for _a in MORE:
+    if _a.get('draft'): continue
     article(_a["slug"],_a["title"],_a["desc"],_a["date"],_a["body"],_a["tagline"],_a.get("cat","Fitness"))
 # flush article pages (sidebar needs the full list)
 for (path,title,desc,inner,date,slug) in ARTPAGES:
