@@ -468,3 +468,112 @@ MORE.append(dict(
 <ul><li>Kreider et al., Journal of the International Society of Sports Nutrition, 2017: creatine position stand.</li><li>Aparna et al., Journal of Family Medicine and Primary Care, 2018: vitamin D deficiency in India.</li><li>Kumar et al., Cureus, 2026: vitamin D deficiency in India and global cut-offs.</li><li>Maunder et al., Diabetes, Obesity and Metabolism, 2020: herbal medicines for weight loss (54 trials).</li><li>Klein and Kiat, Journal of Human Nutrition and Dietetics, 2015: detox diets.</li><li>Wolfe, Journal of the International Society of Sports Nutrition, 2017: BCAAs and muscle protein synthesis.</li><li>Clemesha et al., World Journal of Men's Health, 2020: testosterone-boosting supplements.</li></ul>
 <div class="box"><b class="t">Check first if</b>you have a medical condition, are pregnant or take medication. Talk to your doctor before starting any supplement.</div>
 """))
+
+
+# ---- Batch 2 (long videos 14, 15, 16), 20 Dec 2026 ----
+MORE.append(dict(
+ slug="broiler-chicken-myths-and-real-concern", date="2026-12-20", cat="Nutrition",
+ title="Is Broiler Chicken Safe? 3 Myths and 1 Real Concern",
+ desc="Hormone injections, desi chicken and washing raw chicken: what is a myth, what is a genuine concern (antibiotics), and three simple rules for buying and cooking chicken safely.",
+ tagline="Fast growth does not mean hormone injections. Here is what the evidence says, what the real concern is, and what to do.",
+ body=vid("https://youtu.be/vI8ixDo6Ows") + """
+<p class="lead">Chicken is one of the easiest ways to hit your protein target, yet many people eat it with guilt or avoid it because of what they have heard about broilers. Some of it is myth. One part is a real concern. Here is how to tell them apart, and what to do about it.</p>
+<h2>Myth 1: broilers are injected with hormones</h2>
+<p>A broiler can reach market weight in roughly 5 to 7 weeks, which looks unnatural, so people assume hormones. The more likely explanation is decades of selective breeding for fast growth, high-energy feed and controlled housing. I have found no evidence that hormone injection is routine, and for a bird this small it would make little economic sense. In the United States, hormone use in poultry has been banned since the 1950s.</p>
+<p>To be precise, I am saying I found no evidence, not that every farm in India follows a rule on it, because the government source I read does not cover hormones. Fast growth does raise questions about animal welfare and meat quality, but that is a separate debate from hormone injection.</p>
+<h2>Myth 2: desi chicken is much healthier</h2>
+<p>Desi (country) birds are usually leaner and slower growing, so the meat is firmer and many people prefer the taste. A large nutrition gap, however, has not been proven, and desi chicken costs more. Pay for taste or farming style if you like, but not for a health promise that nobody has shown.</p>
+<h2>The real concern: antibiotics</h2>
+<p>Antibiotics have been used in poultry for disease control and, in some places, for growth promotion. In 2014 the Centre for Science and Environment tested 70 chicken samples from Delhi and the NCR and reported that 40 percent contained antibiotic residues (reported by Business Standard, 31 July 2014). It is an old and small study, so treat it as a snapshot of Delhi-NCR in 2014, not a picture of today.</p>
+<p>The government itself says antibiotics are not permitted as growth promoters. Yet in a Lok Sabha reply in July 2024 (Unstarred Question 1302), the Department of Animal Husbandry and Dairying also noted that it has been reported that many poultry farmers use antimicrobials as feed additives, including as growth promoters. India banned colistin, a last-resort antibiotic, for food animals and poultry on 19 July 2019, so rules exist, but enforcement is the open question.</p>
+<p>The bigger worry is antibiotic resistance: overuse can help resistant bacteria spread. For you, this does not mean giving up chicken. It means buying carefully, cooking fully and handling raw chicken properly.</p>
+<h2>Myth 3: washing raw chicken makes it safe</h2>
+<p>Rinsing raw chicken in the sink can splash germs onto the counter, taps and nearby food, and it does not make the chicken safe. Cooking does. Wipe the surface if needed, then cook it properly.</p>
+<h2>What to do: three rules</h2>
+<ol>
+<li><b>Cook it fully.</b> Common food safety guidance is to reach about 75 degrees C inside, with no pink meat. A food thermometer makes this easy. Wash your hands, board and knife after handling raw chicken, and use a separate board if you can. Undercooked chicken is a more common risk than hormones.</li>
+<li><b>Buy from a clean, trusted seller.</b> Choose fresh, chilled chicken with no bad smell and no slimy surface. Store raw chicken at the bottom of the fridge so it cannot drip onto other food.</li>
+<li><b>Choose skinless pieces and rotate your protein.</b> Skinless cuts have fewer calories. Mix in fish, eggs, paneer and lentils so you do not depend on one source. If you need a protein top-up, our guide on <a href="/articles/how-to-choose-a-whey-protein/">how to choose a whey protein</a> explains what to check.</li>
+</ol>
+<div class="box"><b class="t">What I use</b>For days when cooking is not possible, I rely on a whey protein I tested. See my picks on the shop page: <a href="/shop/">my protein picks</a>.</div>
+<h2>Recap</h2>
+<ul>
+<li>Myths: hormone injection, desi chicken as a miracle food, washing raw chicken for safety.</li>
+<li>Real concern: antibiotic use and resistance.</li>
+<li>Fix: cook fully, buy clean, handle safely.</li>
+</ul>
+<h2>Sources</h2>
+<ul><li>Centre for Science and Environment (2014), as reported by Business Standard, 31 July 2014: antibiotic residues in 40 percent of 70 chicken samples in Delhi-NCR.</li><li>Department of Animal Husbandry and Dairying, Lok Sabha Unstarred Question 1302, 30 July 2024.</li><li>The Poultry Site, 26 July 2019: India bans the use of colistin in poultry.</li><li>Cooking temperature of 75 degrees C is common food safety guidance; check your local food safety authority.</li></ul>
+<div class="box"><b class="t">Check first if</b>you are pregnant, elderly, immunocompromised or cooking for young children. Talk to your doctor about food safety for your situation.</div>
+"""))
+
+MORE.append(dict(
+ slug="egg-myths-india-plastic-hormone-fresh", date="2026-12-20", cat="Nutrition",
+ title="Egg Myths in India: Plastic, Hormone and Fertilised Eggs, and the Real Risk",
+ desc="Are plastic eggs real? Are eggs injected with hormones? Are brown eggs healthier? Five egg myths, the real food safety concern, how to store eggs and a simple home freshness test.",
+ tagline="Five egg myths answered, the one real risk (Salmonella and handling), and a 10-second freshness test.",
+ body=vid("https://youtu.be/ZBOySyWj54U") + """
+<p class="lead">Every few weeks a new egg scare goes viral: plastic eggs, hormone eggs, fertilised eggs. Most are myths. One needs a little care. Here are five common claims, the real concern and a simple freshness test you can do at home.</p>
+<h2>Myth 1: plastic or fake eggs are sold in India</h2>
+<p>Viral videos show a "rubber egg" that bounces. The Food Safety and Standards Authority of India (FSSAI) has publicly addressed the plastic egg claim (reported in August 2018). It explained that an old egg can look odd when cracked because water loss makes it shrink, which is not plastic. A fake egg would also cost more to make than a real one. The simplest check is to crack it: a real egg has a shell that breaks, a white and a yolk.</p>
+<h2>Myth 2: eggs are injected with hormones</h2>
+<p>A hen lays an egg on her own cycle, so there is no injection step. Laying hens are bred to lay many eggs, and feed and lighting management matter, but that is breeding and farming, not injected hormones. I have found no evidence of injection, so that is all I can honestly say.</p>
+<h2>Myth 3: brown or country eggs are healthier</h2>
+<p>Shell colour comes from the breed of the hen. Nutrition is broadly similar between brown and white eggs. A hen's diet and farming can shift some nutrients a little, and some people prefer the taste of country eggs. Pay for taste or farming style, not for a health promise.</p>
+<h2>Myth 4: store eggs are fertilised</h2>
+<p>Commercial table eggs generally come from hens kept without roosters, so they are unfertilised and nothing is developing inside. Whether you eat eggs is your own choice, but the fertilised-egg worry does not apply to normal store eggs.</p>
+<h2>The real concern: Salmonella and handling</h2>
+<p>Eggs can carry Salmonella bacteria on the shell or, less often, inside. Undercooked eggs carry more risk, especially for young children, older people and pregnant women. Food safety agencies such as the US FDA advise cooking eggs until firm.</p>
+<ul>
+<li>Buy clean, uncracked eggs. FSSAI guidance also says to avoid dirty or cracked eggs.</li>
+<li>Cook until the white is firm, and the yolk too if you are in a higher-risk group.</li>
+<li>Wash your hands after handling raw egg.</li>
+</ul>
+<h2>Myth 5: you must not refrigerate eggs</h2>
+<p>In India eggs are often sold at room temperature, so people ask which is right. FSSAI's guidance says eggs keep their quality best in the fridge, and that they lose quality in about a day at room temperature compared with four to five days in the fridge. Keep eggs in the fridge, eat them within a few days, and do not leave cooked eggs out for hours.</p>
+<h2>A 10-second freshness test</h2>
+<p>This is a common kitchen test, not an official one. Put the egg in a bowl of water. A fresh egg sinks and lies flat. An older egg tilts or stands up because its air cell grows. A floating egg is old, so throw it away. If an egg smells bad when you crack it, bin it too.</p>
+<h2>Recap</h2>
+<ul>
+<li>Plastic eggs and hormone injection are myths, brown is not healthier by default, and store eggs are unfertilised.</li>
+<li>The real care is handling and cooking.</li>
+</ul>
+<p>Eggs are one of the cheapest sources of complete protein. For ideas on mixing protein sources through the day, see our guides on <a href="/articles/lean-bulk-desk-job-build-muscle-without-belly-fat/">building muscle at a desk job</a> and <a href="/articles/lose-12-kg-fast-without-losing-muscle/">losing fat without losing muscle</a>.</p>
+<h2>Sources</h2>
+<ul><li>FSSAI news item, 14 August 2018: plastic egg myth, storage and handling of eggs (a newspaper report of an FSSAI note).</li><li>Brown versus white nutrition, unfertilised table eggs and hormones: general poultry knowledge, so wording is kept cautious.</li><li>Freshness water test: common kitchen advice, not an FSSAI test.</li></ul>
+<div class="box"><b class="t">Check first if</b>you are pregnant, elderly, immunocompromised or cooking for young children. Ask your doctor about eating eggs safely.</div>
+"""))
+
+MORE.append(dict(
+ slug="gym-five-days-not-growing-4-numbers", date="2026-12-20", cat="Training",
+ title="Gym 5 Days a Week and Not Growing? Fix These 4 Numbers",
+ desc="Training hard but not building muscle? Four numbers decide it: weekly hard sets per muscle, frequency, reps in reserve and progress instead of soreness, with the studies behind each.",
+ tagline="Ten hard sets, twice a week, one to three reps left in the tank, and zero credit for soreness.",
+ body=vid("https://youtu.be/JHMkHKwCYJA") + """
+<p class="lead">Five days a week in the gym and the mirror looks the same? Before you blame genetics, check your numbers. Effort is rarely the problem. These four numbers usually are.</p>
+<h2>Number 1: ten hard sets per muscle per week</h2>
+<p>A set is one round of reps followed by rest. "Ten hard sets" is the weekly total for one muscle across all your exercises and days, not ten sets of one exercise in a row. For chest it could be Monday: three sets of incline dumbbell press and two sets of flat press, then Thursday: three sets of incline again and two sets of cable fly. Five plus five is ten.</p>
+<p>"Hard" means you stopped a few reps before failure, so the last reps were a real fight. A 2017 meta-analysis of 15 studies in the Journal of Sports Sciences (Schoenfeld, Ogborn and Krieger) found a dose-response pattern: more weekly sets were linked to more muscle growth, with the data running up to about ten sets. Note the limits. Many participants were beginners and only two of the 15 studies were in trained people, so ten is a sensible starting point, not a magic number.</p>
+<p>Picture a lifter on a five-day split with nine chest sets on Monday. If he is scrolling his phone between sets and the last four sets are easy, he has maybe four hard sets. That is why five days can feel like zero. This week, count hard sets for each muscle. Anything under ten, add sets there.</p>
+<h2>Number 2: twice a week</h2>
+<p>A 2016 meta-analysis of 10 studies in Sports Medicine (Schoenfeld, Ogborn and Krieger) found that training a muscle twice a week produced more growth than once a week. A later review in Sports Medicine (2019) noted that when total weekly sets are equal, frequency matters much less.</p>
+<p>So twice a week is not magic, it is practical. Ten hard sets in one session means a very long workout where the last sets are junk. Five sets on Monday and five on Thursday means every set is fresh. A push-pull-legs split run twice a week fits this well, and our <a href="/articles/lean-bulk-desk-job-build-muscle-without-belly-fat/">lean bulk plan for desk jobs</a> shows a full week. With only one chest day, split it into a heavier and a lighter session.</p>
+<h2>Number 3: one to three reps in reserve</h2>
+<p>If you finish a set and could have done eight more reps, it was a warm-up. But you do not need to grind to failure either. A 2024 study in the Journal of Sports Sciences followed 18 trained lifters for eight weeks. One group trained to complete failure and the other stopped one or two reps short. Muscle growth was similar, but the failure group got more fatigued.</p>
+<p>So stop one to three reps before failure. The last rep should be slow and tough but still yours. If your last rep looks the same as your first, add weight or reps next time. Going to failure is more reasonable on the last set of an isolation exercise such as curls or lateral raises than on heavy squats or the bench press.</p>
+<h2>Number 4: zero credit for soreness</h2>
+<p>Soreness feels like proof, but a 2018 review in the European Journal of Applied Physiology (Damas, Libardi and Ugrinowitsch) found that muscle damage and soreness are a poor guide to growth. Soreness is mostly your muscle meeting something new. After a few weeks of the same plan it fades, and growth continues. Chasing soreness also pushes people to change exercises every week, so they never add weight to anything.</p>
+<p>Track progress instead: did you beat last week by one rep or a little weight? That is your scoreboard. If you want the full method, read <a href="/articles/progressive-overload-no-results-gym/">progressive overload: why you stop growing</a>.</p>
+<h2>Your weekly template</h2>
+<ul>
+<li>Three or four exercises per muscle group per session.</li>
+<li>Around three hard sets per exercise, with each muscle trained twice a week.</li>
+<li>Log reps and weight, and beat the log.</li>
+<li>Eat enough protein and sleep about seven hours. Even a perfect plan struggles without them.</li>
+<li>Give it eight weeks before you judge it.</li>
+</ul>
+<div class="box"><b class="t">What I use</b>Dumbbells you can adjust in small steps make it easier to beat last week's numbers at home. See the one I use on the shop page: <a href="/shop/#dumbbells">my adjustable dumbbells</a>.</div>
+<h2>Sources</h2>
+<ul><li>Schoenfeld, Ogborn and Krieger, Journal of Sports Sciences, 2017: dose-response between weekly resistance training volume and muscle mass (15 studies).</li><li>Schoenfeld, Ogborn and Krieger, Sports Medicine, 2016: resistance training frequency and muscle hypertrophy (10 studies).</li><li>Schoenfeld, Grgic and Krieger, Sports Medicine, 2019: frequency with equated volume.</li><li>Journal of Sports Sciences, 2024: failure versus 1 to 2 reps in reserve in 18 trained lifters over 8 weeks.</li><li>Damas, Libardi and Ugrinowitsch, European Journal of Applied Physiology, 2018: muscle damage and hypertrophy.</li></ul>
+<div class="box"><b class="t">Check first if</b>you have an injury or a medical condition. Talk to a doctor or qualified coach before increasing your training volume.</div>
+"""))
